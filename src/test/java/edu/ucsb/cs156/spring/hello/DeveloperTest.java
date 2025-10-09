@@ -22,14 +22,26 @@ public class DeveloperTest {
 
     @Test
     public void getName_returns_correct_name() {
-        assertEquals("Avaneesh V.", Developer.getName());
+        assertEquals("Avaneesh K.", Developer.getName());
     }
 
-    // TODO: Add additional tests as needed to get to 100% jacoco line coverage, and
-    // 100% mutation coverage (all mutants timed out or killed)
     @Test
     public void getGithubId_returns_correct_githubId() {
-        assertEquals("AvaneeshVinothK", Developer.getGithubId())
+        assertEquals("AvaneeshVinothK", Developer.getGithubId());
     }
 
+    @Test
+    public void getTeam_returns_team_with_correct_name() {
+        Team t = Developer.getTeam();
+        assertEquals("f25-11", t.getName());
+    }
+
+    @Test
+    public void getTeam_returns_team_with_correct_members() {
+        Team  t = Developer.getTeam();
+        String[] teamMembers = {"Avaneesh K.", "Ethan C.", "Ethan K.", "Jehmiah P.", "Sagnik B.", "Tara R."};
+        for (String member: teamMembers) {
+            assertTrue(t.getMembers().contains(member), "Team should contain " + member);
+        }
+    }
 }
