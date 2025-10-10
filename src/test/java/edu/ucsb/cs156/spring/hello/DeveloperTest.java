@@ -39,7 +39,7 @@ public class DeveloperTest {
     @Test
     public void getTeam_returns_team_with_correct_members() {
         Team  t = Developer.getTeam();
-        String[] teamMembers = {"Avaneesh K.", "Ethan C.", "Ethan K.", "Jehmiah P.", "Sagnik B.", "Tara R."};
+        String[] teamMembers = {"ETHAN YUI", "SAGNIK", "JEHMIAH ALEXANDER JAM", "ETHAN DONGGUN", "AVANEESH", "TARA"};
         for (String member: teamMembers) {
             assertTrue(t.getMembers().contains(member), "Team should contain " + member);
         }
